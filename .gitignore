@@ -1,0 +1,13 @@
+flet_app.py
+
+.venv
+venv
+env
+
+pycache/
+__pycache__/
+
+build/
+
+.vscode/
+.idea/
